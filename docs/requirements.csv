@@ -1,1 +1,11 @@
 id,type,parent,text,priority,iteration
+REQ-01,REQ,,Support 5 interface languages (kk ru en tg tr) with instant UI switching,Must,1
+AC-01,AC,REQ-01,Clicking any language button updates all data-i18n elements and document lang without reload or 404 errors,Must,1
+REQ-02,REQ,,Provide responsive mobile layout down to 375px viewport width,Must,1
+AC-02,AC,REQ-02,At 375px width content stacks cleanly without horizontal scrollbar and mobile navigation menu toggles properly,Must,1
+REQ-03,REQ,,Validate contact form inputs and compose mailto link on valid submission,Must,1
+AC-03,AC,REQ-03,Empty name invalid email or message under 10 chars shows field errors; valid input opens mailto client,Must,1
+REQ-04,REQ,,Deploy static website over HTTPS on free public hosting,Must,1
+AC-04,AC,REQ-04,Site loads via https://25b032389-tsis.infinityfreeapp.com with valid TLS and zero broken assets,Must,1
+REQ-05,REQ,,Persist selected interface language across page reloads,Should,1
+AC-05,AC,REQ-05,Selected language code is saved in localStorage and restored on subsequent visits,Should,1
