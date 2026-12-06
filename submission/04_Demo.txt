@@ -1,4 +1,4 @@
-URL: https://
+URL: https://25b032389-tsis.infinityfreeapp.com
 Commit: v1.0
-Test credentials: see submission form / not required
-Known limitations:
+Test credentials: not required (static site without authentication)
+Known limitations: Static hosting on InfinityFree does not execute server-side mail scripts, so the contact form validates inputs on the client side and opens the user's email client via mailto:.

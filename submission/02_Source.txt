@@ -1,2 +1,4 @@
-Repository: https://github.com/
-Vibe platform project: https://
+GitHub Repository: https://github.com/yusufiyusupov08/tsis01-25B032389
+Release Tag: v1.0
+Live Website URL: https://25b032389-tsis.infinityfreeapp.com
+Vibe-Coding Platform: Bolt.new (https://bolt.new)

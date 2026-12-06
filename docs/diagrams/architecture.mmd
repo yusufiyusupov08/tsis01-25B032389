@@ -1,0 +1,8 @@
+flowchart TD
+    User[Visitor Browser] -->|HTTPS GET| Host[InfinityFree Static Hosting]
+    Host --> HTML[index.html + CSS/JS Bundle]
+    User -->|Click Lang Button| Switcher[i18n Client Module]
+    Switcher -->|Fetch JSON| Dicts[/i18n/kk,ru,en,tg,tr.json/]
+    Switcher -->|Save Code| LS[(localStorage)]
+    User -->|Submit Contact Form| Validator[Client Form Validator]
+    Validator -->|Valid Input| Mail[mailto: Email Client Handoff]
