@@ -1,11 +1,27 @@
 id,type,parent,text,priority,iteration
-REQ-01,REQ,,Support 5 interface languages (kk ru en tg tr) with instant UI switching,Must,1
-AC-01,AC,REQ-01,Clicking any language button updates all data-i18n elements and document lang without reload or 404 errors,Must,1
-REQ-02,REQ,,Provide responsive mobile layout down to 375px viewport width,Must,1
-AC-02,AC,REQ-02,At 375px width content stacks cleanly without horizontal scrollbar and mobile navigation menu toggles properly,Must,1
-REQ-03,REQ,,Validate contact form inputs and compose mailto link on valid submission,Must,1
-AC-03,AC,REQ-03,Empty name invalid email or message under 10 chars shows field errors; valid input opens mailto client,Must,1
-REQ-04,REQ,,Deploy static website over HTTPS on free public hosting,Must,1
-AC-04,AC,REQ-04,Site loads via https://25b032389-tsis.infinityfreeapp.com with valid TLS and zero broken assets,Must,1
-REQ-05,REQ,,Persist selected interface language across page reloads,Should,1
-AC-05,AC,REQ-05,Selected language code is saved in localStorage and restored on subsequent visits,Should,1
+FR-01,FR,,Visitor can switch UI language across kk ru en tg and tr without page reload,high,1
+FR-02,FR,,Selected interface language is persisted in browser localStorage,medium,1
+FR-03,FR,,Page updates html lang attribute and document metadata on language switch,high,1
+FR-04,FR,,Site displays structured sections for intro education subjects activities projects plans contact and privacy,high,1
+FR-05,FR,,Contact form validates name email and message fields on the client side,high,1
+FR-06,FR,,Valid contact form submission opens user email client via prefilled mailto link,medium,1
+FR-07,FR,,Mobile navigation menu toggles cleanly on small screens,high,2
+FR-08,FR,,All translation dictionaries load dynamically from static JSON files without 404 errors,high,2
+NFR-01,NFR,,All pages and assets are served strictly over HTTPS without mixed content,high,1
+NFR-02,NFR,,Responsive layout renders cleanly down to 375px viewport width without horizontal scroll,high,1
+NFR-03,NFR,,All images include meaningful localized alt attributes for accessibility,medium,1
+NFR-04,NFR,,Pages declare UTF-8 charset and responsive viewport meta tags,high,1
+NFR-05,NFR,,Zero API keys passwords or secrets are stored in client code or Git history,high,1
+NFR-06,NFR,,Static bundle loads quickly with modular Vite CSS and JS assets,medium,2
+US-01,US,FR-01,As a visitor I want to switch the site language so I can read content in my preferred language,high,1
+US-02,US,FR-02,As a returning visitor I want my chosen language remembered across page reloads,medium,1
+US-03,US,FR-04,As a recruiter or teacher I want to inspect education subjects projects and plans in clear sections,high,1
+US-04,US,FR-05,As a visitor I want immediate validation feedback if I enter invalid contact details,high,1
+US-05,US,FR-07,As a mobile user I want to open and close the navigation menu smoothly on a 375px screen,high,2
+US-06,US,NFR-01,As a visitor I want to access the live website securely over HTTPS,high,2
+AC-01,AC,US-01,"Given the home page, When I click any language button (KK RU EN TG TR), Then all data-i18n text updates instantly",high,1
+AC-02,AC,US-02,"Given a selected language, When I reload the page, Then the same language is restored from localStorage",medium,1
+AC-03,AC,US-03,"Given the main page, When I scroll or use navigation links, Then all 8 data-section blocks are visible and properly formatted",high,1
+AC-04,AC,US-04,"Given the contact form, When I submit empty name invalid email or short message, Then inline error messages appear",high,1
+AC-05,AC,US-05,"Given a 375px mobile viewport, When I tap the menu button, Then navigation links expand without horizontal overflow",high,2
+AC-06,AC,US-06,"Given the public URL, When I open https://25b032389-tsis.infinityfreeapp.com, Then it loads with valid TLS and zero console errors",high,2

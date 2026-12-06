@@ -1,14 +1,14 @@
 # AI workflow and agentic review
 
 ## Context given to the agent
-The AI assistants (Bolt.new for initial UI scaffolding and Gemini for debugging, i18n verification, deployment troubleshooting, and documentation structuring) were provided with the project requirements (`kk`, `ru`, `en`, `tg`, `tr` support), `375px` mobile responsiveness constraints, Vite build configuration, and live browser console outputs.
+Provided project requirements, 5-language target scope (`kk`, `ru`, `en`, `tg`, `tr`), modular Vite static build architecture, InfinityFree HTTPS hosting constraints, and automated DOM marker rules (`data-testid`, `data-section`).
 
 ## Review findings
 
 | ID | Suggestion | Decision | Reason | Evidence (commit, file, test) |
 | --- | --- | --- | --- | --- |
-| R-01 | Generate initial responsive layout and CSS grid in Bolt.new | Accepted | Accelerated UI scaffolding and semantic HTML5 structure | `docs/evidence/v0_bolt_output.png`, `index.html` |
-| R-02 | Use implicit global variable for active language state in `src/main.js` | Rejected / Fixed | Caused `ReferenceError: currentLang is not defined` in strict ES module mode; fixed with explicit `let currentLang` | `src/main.js`, `TC-01` |
-| R-03 | Copy only `kk`, `ru`, `en` JSON files during Vite production build | Rejected / Fixed | Caused `404` errors when switching to Tajik (`tg`) or Turkish (`tr`); updated `vite.config.js` to copy all 5 JSON bundles | `vite.config.js`, `TC-01` |
-| R-04 | Use client-side validation + `mailto:` instead of backend PHP script | Accepted | Compatible with static InfinityFree hosting without exposing credentials | `docs/04_testing.md`, `TC-03` |
-| R-05 | Provision clean subdomain after FTP `530 Access Denied` on initial host | Accepted | Resolved hosting permission lock and enabled clean HTTPS deployment | `docs/06_deployment.md`, `TC-04` |
+| R-01 | Explicitly declare `let currentLang = DEFAULT_LANG` in `src/main.js` to fix strict ES module `ReferenceError`. | accepted | Prevents runtime crash during language switching in production builds. | `25e2ed5`, `src/main.js`, `T-05` |
+| R-02 | Add a Vite `closeBundle` hook to copy all 5 JSON dictionaries into `dist/i18n/`. | accepted | Ensures `tg.json` and `tr.json` do not return `404` on static hosting. | `25e2ed5`, `vite.config.js`, `T-04` |
+| R-03 | Use `textContent` instead of `innerHTML` when injecting localized strings into DOM nodes. | accepted | Eliminates DOM XSS vectors while rendering translation strings. | `25e2ed5`, `src/main.js`, `T-12` |
+| R-04 | Use `Kazak-Britişk Teknik Üniversitesi` in `tr.json` for KBTU translation. | corrected | `Britişk` is a Russian phonetic calque; corrected to official Turkish `Kazakistan-Britanya Teknik Üniversitesi`. | `d367c43`, `src/i18n/tr.json`, `T-04` |
+| R-05 | Add a
