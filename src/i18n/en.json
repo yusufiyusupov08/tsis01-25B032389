@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "Yusupov Yusufjon — Software Engineering Student at KBTU",
+    "description": "Personal website of Yusupov Yusufjon, a 2nd-year Software Engineering student at the Kazakh-British Technical University (KBTU): education, subjects, projects and plans."
+  },
+  "nav": {
+    "skip": "Skip to content",
+    "menu": "Menu",
+    "navLabel": "Main navigation",
+    "langLabel": "Language switcher",
+    "intro": "Intro",
+    "education": "Education",
+    "subjects": "Subjects",
+    "activities": "Interests",
+    "projects": "Projects",
+    "plans": "Plans",
+    "contact": "Contact"
+  },
+  "intro": {
+    "greeting": "Hello!",
+    "heading": "I'm Yusupov Yusufjon, a Software Engineering student at KBTU",
+    "lead": "I study in Almaty and I'm interested in web development and artificial intelligence. On this site I briefly share my studies, projects and plans.",
+    "chip1": "Almaty",
+    "chip2": "Software Engineering",
+    "chip3": "KBTU",
+    "cta_contact": "Contact me",
+    "cta_projects": "See projects",
+    "photo_alt": "Workspace with a laptop showing code on the screen"
+  },
+  "education": {
+    "title": "Education",
+    "degree": "Bachelor of Software Engineering",
+    "school": "Kazakh-British Technical University (KBTU), Almaty",
+    "period": "2025 — 2029 (expected)",
+    "detail": "I'm currently in my second year. Before that, I successfully completed my school education.",
+    "focus_title": "Main focus",
+    "focus_text": "I'm interested in software development and artificial intelligence, and I study C++, Python and web technologies.",
+    "photo_alt": "Modern university building"
+  },
+  "subjects": {
+    "title": "Subjects",
+    "lead": "The main courses I'm taking this semester.",
+    "s1": "Software Engineering",
+    "s2": "Calculus",
+    "s3": "Principles of Programming",
+    "s4": "Linear Algebra",
+    "s5": "Discrete Mathematics"
+  },
+  "activities": {
+    "title": "Interests",
+    "lead": "The areas of technology I focus on.",
+    "a1_title": "Web development",
+    "a1_text": "I build web pages with HTML, CSS and JavaScript.",
+    "a2_title": "AI and personal finance",
+    "a2_text": "I'm interested in using AI in personal finance applications.",
+    "a3_title": "Automation",
+    "a3_text": "I write Telegram bots that automate routine tasks."
+  },
+  "projects": {
+    "title": "Projects",
+    "lead": "Small projects I have built during my studies.",
+    "p1_meta": "Prototype",
+    "p1_title": "AI Wallet",
+    "p1_desc": "A prototype of a smart personal finance tracker powered by AI: expense tracking and analysis.",
+    "p2_meta": "Telegram bot",
+    "p2_title": "Telegram Bot",
+    "p2_desc": "A utility Telegram bot that automates routine tasks."
+  },
+  "plans": {
+    "title": "Plans",
+    "lead": "What I want to do next.",
+    "item1": "Keep up my studies at KBTU.",
+    "item2": "Go deeper into artificial intelligence and software engineering.",
+    "item3": "Do an internship at a tech company to gain hands-on experience.",
+    "item4": "Improve my own projects and publish them on GitHub."
+  },
+  "contact": {
+    "title": "Contact",
+    "lead": "If you have a question, reach me via GitHub or use the form below.",
+    "name_label": "Your name",
+    "name_placeholder": "For example: Yusuf",
+    "email_label": "Email",
+    "email_placeholder": "you@example.com",
+    "message_label": "Message",
+    "message_placeholder": "Type your message here…",
+    "submit": "Send",
+    "success": "Thank you! Your email app should open with the message ready to send.",
+    "privacy_note": "The details from this form are only used to get back to you.",
+    "github_title": "Reach me on GitHub",
+    "github_text": "My GitHub profile: you can see my projects and code there.",
+    "github_cta": "GitHub profile",
+    "err_name": "Please enter a name of at least 2 characters.",
+    "err_email": "Please enter a valid email address.",
+    "err_message": "Your message should be at least 10 characters long."
+  },
+  "privacy": {
+    "title": "Privacy",
+    "body1": "This site has no accounts and does not collect data. A message sent through the form is composed in your own email application and is only sent with your confirmation.",
+    "body2": "To remember your chosen interface language, the site uses localStorage in your browser: only the language code is stored there. Nothing else is collected and nothing is passed on to third parties.",
+    "updated": "Last updated: December 2026."
+  },
+  "footer": {
+    "privacy_link": "Privacy",
+    "built": "This is a static site — no backend, no data collection."
+  }
+}

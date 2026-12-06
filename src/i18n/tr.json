@@ -1,0 +1,106 @@
+{
+  "meta": {
+    "title": "Yusupov Yusufjon — KBTU Yazılım Mühendisliği Öğrencisi",
+    "description": "Kazak-Britişk Teknik Üniversitesi (KBTU) Yazılım Mühendisliği 2. sınıf öğrencisi Yusupov Yusufjon'un kişisel web sitesi: eğitim, dersler, projeler ve planlar."
+  },
+  "nav": {
+    "skip": "İçeriğe geç",
+    "menu": "Menü",
+    "navLabel": "Ana gezinme",
+    "langLabel": "Dil seçimi",
+    "intro": "Hakkımda",
+    "education": "Eğitim",
+    "subjects": "Dersler",
+    "activities": "İlgi alanları",
+    "projects": "Projeler",
+    "plans": "Planlar",
+    "contact": "İletişim"
+  },
+  "intro": {
+    "greeting": "Merhaba!",
+    "heading": "Ben Yusupov Yusufjon, KBTU'da Yazılım Mühendisliği öğrencisiyim",
+    "lead": "Almatı'da okuyorum, web geliştirme ve yapay zekâ ile ilgileniyorum. Bu sitede eğitimimi, projelerimi ve planlarımı kısaca anlattım.",
+    "chip1": "Almatı",
+    "chip2": "Yazılım Mühendisliği",
+    "chip3": "KBTU",
+    "cta_contact": "Bana ulaşın",
+    "cta_projects": "Projeleri gör",
+    "photo_alt": "Ekranında kod bulunan dizüstü bilgisayarlı çalışma masası"
+  },
+  "education": {
+    "title": "Eğitim",
+    "degree": "Yazılım Mühendisliği Lisansı",
+    "school": "Kazak-Britişk Teknik Üniversitesi (KBTU), Almatı",
+    "period": "2025 — 2029 (tahmini)",
+    "detail": "Şu anda 2. sınıf öğrencisiyim. Bundan önce lise öğrenimimi başarıyla tamamladım.",
+    "focus_title": "Ana odak",
+    "focus_text": "Yazılım geliştirme ve yapay zekâ ile ilgileniyorum; C++, Python ve web teknolojileri öğreniyorum.",
+    "photo_alt": "Modern üniversite binası"
+  },
+  "subjects": {
+    "title": "Dersler",
+    "lead": "Bu dönem aldığım ana dersler.",
+    "s1": "Yazılım Mühendisliği",
+    "s2": "Analiz",
+    "s3": "Programlama Temelleri",
+    "s4": "Lineer Cebir",
+    "s5": "Ayrık Matematik"
+  },
+  "activities": {
+    "title": "İlgi alanları",
+    "lead": "Teknolojinin hangi alanlarına odaklanıyorum.",
+    "a1_title": "Web geliştirme",
+    "a1_text": "HTML, CSS ve JavaScript ile web sayfaları geliştiriyorum.",
+    "a2_title": "Yapay zekâ ve finans",
+    "a2_text": "Yapay zekânın kişisel finans uygulamalarında kullanımıyla ilgileniyorum.",
+    "a3_title": "Otomasyon",
+    "a3_text": "Tekrarlayan görevleri otomatikleştiren Telegram botları yazıyorum."
+  },
+  "projects": {
+    "title": "Projeler",
+    "lead": "Öğrenimim sırasında geliştirdiğim küçük projeler.",
+    "p1_meta": "Prototip",
+    "p1_title": "AI Wallet",
+    "p1_desc": "Yapay zekâ destekli akıllı kişisel finans takibi prototipi: harcama kaydı ve analizi.",
+    "p2_meta": "Telegram botu",
+    "p2_title": "Telegram Botu",
+    "p2_desc": "Tekrarlayan görevleri otomatikleştiren yardımcı bir Telegram botu."
+  },
+  "plans": {
+    "title": "Planlar",
+    "lead": "Yakın zamanda yapmak istediklerim.",
+    "item1": "KBTU'daki eğitimimi iyi bir düzeyde sürdürmek.",
+    "item2": "Yapay zekâ ve yazılım mühendisliği bilgimi derinleştirmek.",
+    "item3": "Deneyim kazanmak için bir teknoloji şirketinde staj yapmak.",
+    "item4": "Kendi projelerimi geliştirip GitHub'da yayımlamak."
+  },
+  "contact": {
+    "title": "İletişim",
+    "lead": "Sorunuz varsa GitHub üzerinden ya da aşağıdaki formu kullanarak yazabilirsiniz.",
+    "name_label": "Adınız",
+    "name_placeholder": "Örneğin: Yusuf",
+    "email_label": "E-posta",
+    "email_placeholder": "you@example.com",
+    "message_label": "Mesaj",
+    "message_placeholder": "Mesajınızı buraya yazın…",
+    "submit": "Gönder",
+    "success": "Teşekkürler! E-posta uygulamanız mesaj hazır şekilde açılacaktır.",
+    "privacy_note": "Formdaki bilgiler yalnızca size dönüş yapmak için kullanılır.",
+    "github_title": "GitHub üzerinden yazın",
+    "github_text": "GitHub profilim: projelerimi ve kodlarımı orada görebilirsiniz.",
+    "github_cta": "GitHub profili",
+    "err_name": "Lütfen en az 2 karakterden oluşan bir ad girin.",
+    "err_email": "Lütfen geçerli bir e-posta adresi girin.",
+    "err_message": "Mesajınız en az 10 karakter uzunluğunda olmalıdır."
+  },
+  "privacy": {
+    "title": "Gizlilik",
+    "body1": "Bu sitede hesap yoktur ve veri toplanmaz. Form aracılığıyla gönderilen mesaj, kendi e-posta uygulamanızda oluşturulur ve yalnızca onayınızla gönderilir.",
+    "body2": "Seçilen arayüz dilini hatırlamak için site tarayıcınızdaki localStorage'ı kullanır: orada yalnızca dil kodu saklanır. Başka hiçbir bilgi toplanmaz ve üçüncü taraflarla paylaşılmaz.",
+    "updated": "Son güncelleme: Aralık 2026."
+  },
+  "footer": {
+    "privacy_link": "Gizlilik",
+    "built": "Bu statik bir sitedir — arka uç yok, veri toplanmaz."
+  }
+}
