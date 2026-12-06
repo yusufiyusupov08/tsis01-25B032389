@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Yusupov Yusufjon — Software Engineering Student at KBTU",
-    "description": "Personal website of Yusupov Yusufjon, a 2nd-year Software Engineering student at the Kazakh-British Technical University (KBTU): education, subjects, projects and plans."
+    "description": "Personal website of Yusupov Yusufjon, a second-year Software Engineering student at the Kazakh-British Technical University (KBTU): education, courses, projects, and plans."
   },
   "nav": {
     "skip": "Skip to content",
@@ -32,7 +32,7 @@
     "degree": "Bachelor of Software Engineering",
     "school": "Kazakh-British Technical University (KBTU), Almaty",
     "period": "2025 — 2029 (expected)",
-    "detail": "I'm currently in my second year. Before that, I successfully completed my school education.",
+    "detail": "I'm currently in my second year. Before university, I successfully completed secondary school.",
     "focus_title": "Main focus",
     "focus_text": "I'm interested in software development and artificial intelligence, and I study C++, Python and web technologies.",
     "photo_alt": "Modern university building"
@@ -48,7 +48,7 @@
   },
   "activities": {
     "title": "Interests",
-    "lead": "The areas of technology I focus on.",
+    "lead": "Technology areas I am interested in.",
     "a1_title": "Web development",
     "a1_text": "I build web pages with HTML, CSS and JavaScript.",
     "a2_title": "AI and personal finance",
@@ -84,7 +84,7 @@
     "message_label": "Message",
     "message_placeholder": "Type your message here…",
     "submit": "Send",
-    "success": "Thank you! Your email app should open with the message ready to send.",
+    "success": "Thank you! Your email app should open with a message ready to send.",
     "privacy_note": "The details from this form are only used to get back to you.",
     "github_title": "Reach me on GitHub",
     "github_text": "My GitHub profile: you can see my projects and code there.",
@@ -96,7 +96,7 @@
   "privacy": {
     "title": "Privacy",
     "body1": "This site has no accounts and does not collect data. A message sent through the form is composed in your own email application and is only sent with your confirmation.",
-    "body2": "To remember your chosen interface language, the site uses localStorage in your browser: only the language code is stored there. Nothing else is collected and nothing is passed on to third parties.",
+    "body2": "To remember your chosen interface language, the site uses localStorage in your browser, where only the language code is stored. No other information is collected or shared with third parties.",
     "updated": "Last updated: December 2026."
   },
   "footer": {

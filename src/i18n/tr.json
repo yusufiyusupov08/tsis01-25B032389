@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Yusupov Yusufjon — KBTU Yazılım Mühendisliği Öğrencisi",
-    "description": "Kazak-Britişk Teknik Üniversitesi (KBTU) Yazılım Mühendisliği 2. sınıf öğrencisi Yusupov Yusufjon'un kişisel web sitesi: eğitim, dersler, projeler ve planlar."
+    "description": "Kazakistan-Britanya Teknik Üniversitesi (KBTU) Yazılım Mühendisliği 2. sınıf öğrencisi Yusupov Yusufjon'un kişisel web sitesi: eğitim, dersler, projeler ve planlar."
   },
   "nav": {
     "skip": "İçeriğe geç",
@@ -30,16 +30,16 @@
   "education": {
     "title": "Eğitim",
     "degree": "Yazılım Mühendisliği Lisansı",
-    "school": "Kazak-Britişk Teknik Üniversitesi (KBTU), Almatı",
+    "school": "Kazakistan-Britanya Teknik Üniversitesi (KBTU), Almatı",
     "period": "2025 — 2029 (tahmini)",
-    "detail": "Şu anda 2. sınıf öğrencisiyim. Bundan önce lise öğrenimimi başarıyla tamamladım.",
-    "focus_title": "Ana odak",
+    "detail": "Şu anda 2. sınıf öğrencisiyim. Üniversiteye başlamadan önce lise eğitimimi başarıyla tamamladım.",
+    "focus_title": "Ana ilgi alanım",
     "focus_text": "Yazılım geliştirme ve yapay zekâ ile ilgileniyorum; C++, Python ve web teknolojileri öğreniyorum.",
     "photo_alt": "Modern üniversite binası"
   },
   "subjects": {
     "title": "Dersler",
-    "lead": "Bu dönem aldığım ana dersler.",
+    "lead": "Bu dönem aldığım başlıca dersler.",
     "s1": "Yazılım Mühendisliği",
     "s2": "Analiz",
     "s3": "Programlama Temelleri",
@@ -48,7 +48,7 @@
   },
   "activities": {
     "title": "İlgi alanları",
-    "lead": "Teknolojinin hangi alanlarına odaklanıyorum.",
+    "lead": "İlgilendiğim teknoloji alanları.",
     "a1_title": "Web geliştirme",
     "a1_text": "HTML, CSS ve JavaScript ile web sayfaları geliştiriyorum.",
     "a2_title": "Yapay zekâ ve finans",
@@ -84,8 +84,8 @@
     "message_label": "Mesaj",
     "message_placeholder": "Mesajınızı buraya yazın…",
     "submit": "Gönder",
-    "success": "Teşekkürler! E-posta uygulamanız mesaj hazır şekilde açılacaktır.",
-    "privacy_note": "Formdaki bilgiler yalnızca size dönüş yapmak için kullanılır.",
+    "success": "Teşekkürler! E-posta uygulamanızda gönderilmeye hazır bir ileti açılacaktır.",
+    "privacy_note": "Formdaki bilgiler yalnızca sizinle iletişim kurmak için kullanılır.",
     "github_title": "GitHub üzerinden yazın",
     "github_text": "GitHub profilim: projelerimi ve kodlarımı orada görebilirsiniz.",
     "github_cta": "GitHub profili",
@@ -95,8 +95,8 @@
   },
   "privacy": {
     "title": "Gizlilik",
-    "body1": "Bu sitede hesap yoktur ve veri toplanmaz. Form aracılığıyla gönderilen mesaj, kendi e-posta uygulamanızda oluşturulur ve yalnızca onayınızla gönderilir.",
-    "body2": "Seçilen arayüz dilini hatırlamak için site tarayıcınızdaki localStorage'ı kullanır: orada yalnızca dil kodu saklanır. Başka hiçbir bilgi toplanmaz ve üçüncü taraflarla paylaşılmaz.",
+    "body1": "Bu sitede hesap bulunmaz ve veri toplanmaz. Form aracılığıyla gönderilen mesaj e-posta uygulamanızda hazırlanır ve yalnızca onayınızla gönderilir.",
+    "body2": "Seçtiğiniz arayüz dilini hatırlamak için site, tarayıcınızdaki localStorage alanını kullanır; burada yalnızca dil kodu saklanır. Başka hiçbir bilgi toplanmaz veya üçüncü taraflarla paylaşılmaz.",
     "updated": "Son güncelleme: Aralık 2026."
   },
   "footer": {
